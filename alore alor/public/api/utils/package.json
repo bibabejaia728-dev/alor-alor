@@ -1,0 +1,6 @@
+{
+  "name": "auto-hls-site",
+  "version": "1.0.0",
+  "main": "api/stream.js",
+  "dependencies": {}
+}

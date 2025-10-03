@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Lecteur Clappr HLS</title>
+  <script src="https://cdn.jsdelivr.net/npm/clappr@latest/dist/clappr.min.js"></script>
+  <style>
+    body {
+      background-color: #000;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    #player {
+      width: 80%;
+      max-width: 900px;
+      height: 500px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="player"></div>
+
+<script>
+  const player = new Clappr.Player({
+    source: "https://v4.vidzy.org/hls2/03/00016/nvj8ybzr0ta4_n/index-v1-a1.m3u8?t=JBPzRe8cMURQuuVHJJQhXaSYOp1FehbDmJVG4FfcpTc&s=1759482636&e=172800&f=84288&i=0.0&sp=0",
+    parentId: "#player",
+    autoPlay: true,
+    mute: true,
+    width: "100%",
+    height: "100%",
+    playback: {
+      playInline: true
+    }
+  });
+</script>
+
+</body>
+</html>
